@@ -1,0 +1,314 @@
+/* =========================================================
+    ARENA PRO SPORTS — CATÁLOGO OFICIAL
+:root {
+    --preto: #111827;
+    --azul: #2563eb;
+    --azul-escuro: #1e3a8a;
+    --cinza: #64748b;
+    --cinza-claro: #e5edf6;
+    --branco: #ffffff;
+}
+
+/* Reset básico e configuração geral da página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0 20px;
+    background: #f4f7fb;
+    color: var(--preto);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--preto);
+}
+
+h2 {
+    padding-bottom: 8px;
+    border-bottom: 3px solid var(--azul);
+}
+
+p {
+    color: var(--cinza);
+}
+
+/* Cabeçalho azul escuro com título centralizado. */
+#cabecalho-principal {
+    max-width: 1100px;
+    margin: 20px auto 0;
+    padding: 30px 20px;
+    background: var(--preto);
+    color: var(--branco);
+    text-align: center;
+}
+
+#cabecalho-principal h1 {
+    color: var(--branco);
+}
+
+#cabecalho-principal p {
+    color: #5b96e2;
+}
+
+#cabecalho-principal hr {
+    width: 80%;
+    height: 2px;
+    border: 0;
+    background: var(--azul);
+}
+
+/* Listas dentro de caixas simples. */
+.lista-categorias,
+.lista-ranking,
+.glossario-tecnico {
+    padding: 18px 28px;
+    border: 1px solid #4771a5;
+    border-left: 4px solid var(--azul);
+    background: var(--branco);
+}
+
+.sublista-categorias {
+    margin-left: 15px;
+}
+
+.glossario-tecnico dt {
+    margin-top: 10px;
+    color: var(--azul-escuro);
+    font-weight: bold;
+}
+
+.glossario-tecnico dd {
+    margin: 5px 0 12px;
+}
+
+/* Tabelas organizadas em azul e branco. */
+table {
+    width: 100% !important;
+    margin: 18px 0;
+    border-collapse: collapse;
+    background: var(--branco) !important;
+}
+
+caption {
+    padding: 12px;
+    background: var(--preto);
+    color: var(--branco);
+}
+
+th,
+td {
+    padding: 10px;
+    border: 1px solid #b1c7e1;
+}
+
+th {
+    background: var(--azul-escuro);
+    color: var(--branco);
+}
+
+tbody tr:nth-child(even) {
+    background: #eef5ff;
+}
+
+.celula-categoria,
+tfoot td {
+    background: var(--cinza-claro);
+}
+
+.tabela-fornecedores-filha {
+    margin: 0;
+}
+
+.tabela-fornecedores-filha thead tr {
+    background: var(--preto) !important;
+}
+
+/* Formulário simples e organizado. */
+.grupo-campos {
+    margin: 15px 0;
+    padding: 18px;
+    border: 1px solid #cbd5e1;
+    background: var(--branco);
+}
+
+.grupo-campos legend {
+    color: var(--azul-escuro);
+    font-weight: bold;
+}
+
+.campo-form {
+    margin-bottom: 14px;
+}
+
+.campo-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.linha-dupla {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #b8c4d1;
+    background: var(--branco);
+    font-family: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--azul);
+    outline: 2px solid #bfdbfe;
+}
+
+.grupo-opcoes {
+    display: flex;
+    gap: 15px;
+}
+
+.opcao-inline {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.acoes-formulario {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+button {
+    min-width: 140px;
+    padding: 10px;
+    border: 1px solid var(--preto);
+    font-family: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-limpar {
+    background: var(--branco);
+}
+
+.btn-enviar {
+    background: var(--azul);
+    color: var(--branco);
+}
+
+/* Rodapé preto simples. */
+#rodape-principal {
+    max-width: 1100px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+#rodape-principal hr {
+    height: 2px;
+    border: 0;
+    background: var(--preto);
+}
+
+/* Responsividade básica para celular. */
+@media (max-width: 700px) {
+    body {
+        padding: 0 10px;
+    }
+
+    .linha-dupla,
+    .grupo-opcoes,
+    .acoes-formulario {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+/* Ajuste final: tema mais simples, direto e com menos elementos decorativos. */
+body {
+    background: #ffffff;
+}
+
+main {
+    margin: 24px auto;
+}
+
+section {
+    margin-bottom: 24px;
+}
+
+h2 {
+    padding: 8px 0;
+    border: 0;
+    border-left: 5px solid var(--azul);
+    padding-left: 12px;
+}
+
+.lista-categorias,
+.lista-ranking,
+.glossario-tecnico,
+.grupo-campos {
+    border: 1px solid #d5dbe5;
+    box-shadow: none;
+}
+
+.glossario-tecnico dd {
+    border: 0;
+}
+
+#cabecalho-principal {
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+table {
+    box-shadow: none;
+}
+
+caption {
+    border: 0;
+}
+
+tbody tr:hover {
+    background: #dbeafe;
+}
+
+button {
+    border-radius: 4px;
+}
